@@ -3,16 +3,26 @@ import pandas as pd
 from pathlib import Path
 
 st.set_page_config(page_title="Zippto Night Owl", layout="wide")
-ROOT = Path(__file__).parent
-df = pd.read_csv(ROOT/"data/processed/orders_dashboard.csv", parse_dates=["created_at_ist"])
+
 df["week_no"] = df["week_no"].astype(int)
 df["hour_band"] = df["hour_band"].astype(str)
 assignment = pd.read_csv(ROOT/"data/processed/experiment_cleaned.csv")
 df = df.merge(assignment[["customer_id","experiment_group"]], on="customer_id", how="left")
 
 st.title("Zippto Night Owl — Economics & Demand")
-st.caption("Audited launch-period delivered orders | Night = 00:00–03:59 IST")
-with st.sidebar:
+st.caption("Audited launch-period delivered orders | Night = 00:00–03:59 IST")from pathlib import Path
+import pandas as pd
+import streamlit as st
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+DATA_PATH = PROJECT_ROOT / "data" / "processed" / "orders_dashboard.csv"
+
+if not DATA_PATH.exists():
+    st.error(f"Dataset not found: {DATA_PATH}")
+    st.stop()
+
+df = pd.read_csv(DATA_PATH, parse_dates=["created_at_ist"])with st.sidebar:
     st.header("Filters")
     cities = sorted(df.city.dropna().unique())
     selected_cities = st.multiselect("City", cities, default=cities)
