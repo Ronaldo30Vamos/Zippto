@@ -1,0 +1,7 @@
+metric,free_delivery,control,unit
+assigned_users,21098.0,20902.0,users
+night_orders,15754.0,13589.0,orders
+night_orders_per_assigned_user,0.74670584889563,0.6501291742416994,orders/user
+night_order_conversion,21.528106929566786,21.17500717634676,percent
+night_AOV,475.5359407134696,474.54272205460296,INR
+contribution_per_assigned_user,-24.576829319446738,-5.405773831131601,INR/user

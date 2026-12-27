@@ -1,0 +1,92 @@
+{
+  "q1_delivered_orders_all_weeks": 316981,
+  "q2_net_gmv_by_city": [
+    {
+      "city": "Bengaluru",
+      "gmv": 32768928.7,
+      "refunds": 645156.96,
+      "net_gmv": 32123771.74
+    },
+    {
+      "city": "Mumbai",
+      "gmv": 29750190.0,
+      "refunds": 586162.51,
+      "net_gmv": 29164027.49
+    },
+    {
+      "city": "Gurugram",
+      "gmv": 17351666.92,
+      "refunds": 334294.26,
+      "net_gmv": 17017372.66
+    },
+    {
+      "city": "Hyderabad",
+      "gmv": 17133019.82,
+      "refunds": 317167.3,
+      "net_gmv": 16815852.52
+    }
+  ],
+  "q3_night_share_pct": 16.890390615106547,
+  "q4_aov_night": 475.07597246361996,
+  "q4_aov_day": 575.3007707278558,
+  "q5_on_time_night_pct": 80.31216985311659,
+  "q5_on_time_day_pct": 66.58401612378188,
+  "q6_margin_night_pre_refund": -21.521774515216578,
+  "q6_margin_day_pre_refund": 97.17427785265578,
+  "q6_margin_night_post_refund": -34.43791396926013,
+  "q6_margin_day_post_refund": 86.75904371844331,
+  "q7_worst_city": {
+    "city": "Hyderabad",
+    "count": 5061,
+    "mean": -52.14308919185932
+  },
+  "q8_night_repeat_rate_pct": 85.71587867975022,
+  "q9_refund_rate_night_pct": 2.718752410706824,
+  "q9_refund_rate_day_pct": 1.8103980846462955,
+  "q10_duplicate_rows": 3702,
+  "q11_utc_rows": 102224,
+  "q12_free_orders_per_user": 0.74670584889563,
+  "q12_control_orders_per_user": 0.6501291742416994,
+  "q12_lift_pct": 14.854997818945147,
+  "experiment_frequency_diff": 0.0965766746539306,
+  "experiment_frequency_ci95": [
+    0.06696001601422705,
+    0.12619333329363416
+  ],
+  "experiment_frequency_p": 1.6609750493178342e-10,
+  "experiment_conversion_free_pct": 21.528106929566786,
+  "experiment_conversion_control_pct": 21.17500717634676,
+  "experiment_conversion_diff_ci95_pct_points": [
+    -0.4307193715275033,
+    1.1369188779675505
+  ],
+  "experiment_conversion_p": 0.37726161867984087,
+  "experiment_aov_free": 475.53594071346964,
+  "experiment_aov_control": 474.54272205460296,
+  "experiment_aov_p": 0.7071809123366387,
+  "experiment_margin_per_user_free": -24.576829319446738,
+  "experiment_margin_per_user_control": -5.405773831131601,
+  "experiment_margin_per_user_p": 4.880992627371461e-174,
+  "srm_p": 0.33887923920748797,
+  "night_users_day_orders_avg": 3.4391168599464765,
+  "non_night_users_day_orders_avg": 3.437303221118915,
+  "day_orders_habit_p": 0.9602110190431956,
+  "store_nights": 896,
+  "store_night_fixed_cost_total": 2060800.0,
+  "empty_store_nights": 0,
+  "forecast_period": "2026-11-23 to 2026-12-20 (historical forecast as of 2026-11-22)",
+  "forecast_total_orders": 14671.5,
+  "forecast_95pct_interval": [
+    14385.0,
+    14986.0
+  ],
+  "forecast_average_daily_orders": 523.9821428571429,
+  "refund_rows": 10005,
+  "refund_rows_linked": 10005,
+  "refund_total": 3374553.45,
+  "experiment_margin_per_user_difference": -19.171055488315137,
+  "experiment_margin_per_user_ci95": [
+    -20.49997389469436,
+    -17.842137081935913
+  ]
+}

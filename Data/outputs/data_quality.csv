@@ -1,0 +1,8 @@
+issue_or_measure,rows,treatment_or_result
+Raw order rows,340249,"340,249 raw rows supplied"
+Duplicate order rows,3702,"3,702 rows beyond first order_id removed"
+Test-flagged raw rows,917,917 flagged rows; 900 distinct test order IDs
+UTC-stamped raw timestamps,102224,Normalize UTC timestamps to IST before assigning day/night
+Refund rows,10005,"10,005 negative refund rows"
+Refund rows matched,10005,All linked through original_order_id
+Rows after cleaning,335647,No duplicate order IDs and no test rows
