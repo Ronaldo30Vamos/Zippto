@@ -24,7 +24,9 @@ if not DATA_PATH.exists():
     st.error(f"Dataset not found: {DATA_PATH}")
     st.stop()
 
-df = pd.read_csv(DATA_PATH, parse_dates=["created_at_ist"])with st.sidebar:
+df = pd.read_csv(DATA_PATH, parse_dates=["created_at_ist"])
+
+with st.sidebar:
     st.header("Filters")
     cities = sorted(df.city.dropna().unique())
     selected_cities = st.multiselect("City", cities, default=cities)
